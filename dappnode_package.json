@@ -1,7 +1,7 @@
 {
   "name": "nearbp.avado.dnp.dappnode.eth",
-  "version": "0.0.80",
-  "upstream": "2.15.1",
+  "version": "0.0.81",
+  "upstream": "2.15.2",
   "description": "Near Validator (mainnet)",
   "autoupdate": true,
   "type": "service",
