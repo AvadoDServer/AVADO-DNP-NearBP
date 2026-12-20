@@ -1,4 +1,4 @@
-FROM --platform=linux/amd64 nearprotocol/nearcore:2.15.2
+FROM --platform=linux/amd64 nearprotocol/nearcore:2.15.3
 #FROM --platform=linux/amd64 nearprotocol/nearcore:latest
 
 RUN apt-get update
